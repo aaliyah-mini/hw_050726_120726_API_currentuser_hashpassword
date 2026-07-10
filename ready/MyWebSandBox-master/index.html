@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title>Film-Panel</title>
+        <link rel="stylesheet" href="/styles/main.css">
+        <script src="/scripts/theme.js"></script>
+        <script src="/scripts/main.js" defer></script>
+    </head>
+
+    <body class ="light">
+        <header class ="header">
+            <img class="logo" src="./images/logo.png" alt="Логотип сайта" width="80" height="80">
+
+            <h1 class="title">Наши фильмы</h1>
+            <nav class="menu">
+                <a href="#">Главная</a>
+                <a href="#movies">Фильмы</a>
+                <a href="#about">О нас</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="admin.html">Админ Панель</a> <!-- в начале было неправильно - удалила слеш перед admin.html -->
+                <button class="theme-button" type="button">LIGHT</button>
+        </nav>
+        </header>
+
+    <div class="movies" id="movies">
+        <h2>Раздел фильмов</h2>
+        <!--Сюда будут втыкаться записи из JS-ки-->
+        <div id="film-container"></div>
+
+        <div id="error-container" style="display:none;"></div>
+    </div>
+
+    <footer class="footer" id="about">
+        <div class="footer-top">
+            <div class="footer-col">
+                <h4>ФИЛЬМЫ</h4>
+                <p>Лучшие фильмы за 2026г.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>Email: myfilms@mail.ru</p>
+                <p>Телефон : 8-999-999-99-99</p>
+            </div>
+            <div class="footer-col">
+                <h4>Соц.Сети</h4>
+                <a class="youtube" href="#">YouTube (Banned)</a>
+                <a class="vk" href="#">Vk</a>
+                <a class="telegram" href="#">Telegram (Banned)</a>
+            </div>
+        </div>
+        <button class="reload-button" type="button" onclick="loadAllData()">Обновить список фильмов</button>
+
+    </footer>
+
+    </body>
+
+</html>

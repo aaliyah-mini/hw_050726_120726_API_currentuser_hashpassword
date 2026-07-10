@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Admin-Panel</title>
+    <link rel="stylesheet" href="styles/admin.css">
+</head>
+
+<body class="dark">
+<button class="theme-toggle" id="themeToggle" title="Переключить тему"></button>
+
+<div class="container">
+    <h1>Админ панель, управление фильмами.</h1>
+
+    <div class="toolbar">
+        <div class="tools">
+            <button class="btn-primary" type="button" id="add_btn">Добавить фильм</button>
+            <button class="btn-primary" type="button" id="edit_btn">Редактировать</button>
+            <button class="btn-primary" type="button" id="delete_btn">Удалить</button>
+            <button class="btn-outline" type="button" id="refresh_btn">Обновить список</button>
+        </div>
+        <div class="counter"><h2>Фильмов: 0</h2></div>
+    </div>
+
+    <div class="films-table">
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Название</th>
+                <th>Описание</th>
+                <th>Постер</th>
+                <th>Год</th>
+            </tr>
+            </thead>
+            <tbody id="filmsTableBody">
+            <!-- СЮДА ВСТАВЛЯЮТСЯ ЗАПИСИ ИЗ JS'ки -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Модальное окно -->
+<div class="modal-addfilm" id="modal">
+    <div class="modal-content">
+        <h2>Форма добавления фильма</h2>
+        <button class="close" id="modal_close">✕</button>
+        <form class="form-group" id="form">
+            <p>
+                <label>Название:</label>
+                <input id="title_input" type="text" placeholder="Введите название фильма">
+            </p>
+            <p>
+                <label>Описание:</label>
+                <input id="description_input" type="text" placeholder="Краткое описание">
+            </p>
+            <p>
+                <label>Год выпуска:</label>
+                <input id="year_input" type="number" placeholder="2024">
+            </p>
+            <p>
+                <label>Путь к постеру:</label>
+                <input id="photo_path" type="text" placeholder="images/film.png">
+            </p>
+            <button class="save" id="added-film_btn-save">Сохранить</button>
+        </form>
+    </div>
+</div>
+
+<script src="scripts/admin.js"></script>
+</body>
+</html>

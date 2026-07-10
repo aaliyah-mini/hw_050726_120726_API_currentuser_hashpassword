@@ -1,0 +1,19 @@
+[
+  {
+    "id":1,
+    "title":"Коммерсант",
+    "year":2026,
+    "image_path":"images/FilmkommersantAvatar.png",
+    "description":"Описание фильма Коммерсант",
+    "isAvalible": false
+  }
+,
+  {
+    "id":2,
+    "title":"Человек Паук",
+    "year":2026,
+    "image_path":"images/SpiderManAvatar.png",
+    "description":"Описание фильма Человек Паук",
+    "isAvalible": true
+  }
+]
